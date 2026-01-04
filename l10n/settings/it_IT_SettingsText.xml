@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE" Language="it_IT">
+      <Text>Spaziatura degli Insediamenti</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE_DESC" Language="it_IT">
+      <Text>Regola la spaziatura minima degli insediamenti e la lunghezza delle rotte commerciali per la partita</Text>
+    </Replace>
+
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD" Language="it_IT">
+      <Text>Standard (3)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD_DESC" Language="it_IT">
+      <Text>Impostazioni standard (separazione di 3 caselle, lunghezza standard delle rotte commerciali)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4" Language="it_IT">
+      <Text>Personalizzato (4)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4_DESC" Language="it_IT">
+      <Text>Spaziatura aumentata degli insediamenti (separazione di 4 caselle, lunghezza delle rotte commerciali +33%)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5" Language="it_IT">
+      <Text>Personalizzato (5)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5_DESC" Language="it_IT">
+      <Text>Spaziatura aumentata degli insediamenti (separazione di 5 caselle, lunghezza delle rotte commerciali +66%)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6" Language="it_IT">
+      <Text>Personalizzato (6)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6_DESC" Language="it_IT">
+      <Text>Spaziatura aumentata degli insediamenti (separazione di 6 caselle, lunghezza delle rotte commerciali +100%)</Text>
+    </Replace>
+
+  </LocalizedText>
+</Database>

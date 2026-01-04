@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<TradeSystemParameterSets>
+		<Update>
+			<Where Type="TRADE_SYSTEM_PARAMSET_EXPLORATION"/>
+			<Set LandRouteRange="30"/>
+		</Update>
+				<Update>
+			<Where Type="TRADE_SYSTEM_PARAMSET_EXPLORATION"/>
+			<Set SeaRouteRange="90"/>
+		</Update>
+	</TradeSystemParameterSets>
+</Database>

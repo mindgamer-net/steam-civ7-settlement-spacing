@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE" Language="de_DE">
+      <Text>Siedlungsabstand</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE_DESC" Language="de_DE">
+      <Text>Passe den minimalen Siedlungsabstand und die Handelsroutenlängen im Spiel an</Text>
+    </Replace>
+
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD" Language="de_DE">
+      <Text>Standard (3)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD_DESC" Language="de_DE">
+      <Text>Standardeinstellungen (3 Felder Abstand, standardmäßige Handelsroutenlängen)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4" Language="de_DE">
+      <Text>Benutzerdefiniert (4)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4_DESC" Language="de_DE">
+      <Text>Erhöhter Siedlungsabstand (4 Felder Abstand, Handelsroutenlänge um 33% erhöht)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5" Language="de_DE">
+      <Text>Benutzerdefiniert (5)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5_DESC" Language="de_DE">
+      <Text>Erhöhter Siedlungsabstand (5 Felder Abstand, Handelsroutenlänge um 66% erhöht)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6" Language="de_DE">
+      <Text>Benutzerdefiniert (6)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6_DESC" Language="de_DE">
+      <Text>Erhöhter Siedlungsabstand (6 Felder Abstand, Handelsroutenlänge um 100% erhöht)</Text>
+    </Replace>
+
+  </LocalizedText>
+</Database>

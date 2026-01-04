@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE" Language="es_ES">
+      <Text>Espaciado de Asentamientos</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE_DESC" Language="es_ES">
+      <Text>Ajusta el espaciado mínimo entre asentamientos y la longitud de las rutas comerciales del juego</Text>
+    </Replace>
+
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD" Language="es_ES">
+      <Text>Estándar (3)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD_DESC" Language="es_ES">
+      <Text>Configuración estándar (separación de 3 casillas, longitud estándar de rutas comerciales)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4" Language="es_ES">
+      <Text>Personalizado (4)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4_DESC" Language="es_ES">
+      <Text>Mayor espaciado entre asentamientos (separación de 4 casillas, longitud de rutas comerciales +33%)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5" Language="es_ES">
+      <Text>Personalizado (5)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5_DESC" Language="es_ES">
+      <Text>Mayor espaciado entre asentamientos (separación de 5 casillas, longitud de rutas comerciales +66%)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6" Language="es_ES">
+      <Text>Personalizado (6)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6_DESC" Language="es_ES">
+      <Text>Mayor espaciado entre asentamientos (separación de 6 casillas, longitud de rutas comerciales +100%)</Text>
+    </Replace>
+
+  </LocalizedText>
+</Database>

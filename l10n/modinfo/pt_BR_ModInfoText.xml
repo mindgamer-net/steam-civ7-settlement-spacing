@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS" Language="pt_BR">
+			<Text>Configurações de Espaçamento de Assentamentos</Text>
+		</Replace>
+		<Replace Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS_DESC" Language="pt_BR">
+			<Text>Configure o espaçamento dos assentamentos e o alcance das rotas comerciais</Text>
+		</Replace>
+	</LocalizedText>
+</Database>

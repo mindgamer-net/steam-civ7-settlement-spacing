@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE" Language="zh_Hant_HK">
+      <Text>定居點間距</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE_DESC" Language="zh_Hant_HK">
+      <Text>調整最小定居點間距與貿易路線距離</Text>
+    </Replace>
+
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD" Language="zh_Hant_HK">
+      <Text>標準（3）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD_DESC" Language="zh_Hant_HK">
+      <Text>標準設定（3格間距，貿易路線距離為標準）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4" Language="zh_Hant_HK">
+      <Text>自訂（4）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4_DESC" Language="zh_Hant_HK">
+      <Text>提高定居點間距（4格間距，貿易路線距離+33%）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5" Language="zh_Hant_HK">
+      <Text>自訂（5）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5_DESC" Language="zh_Hant_HK">
+      <Text>提高定居點間距（5格間距，貿易路線距離+66%）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6" Language="zh_Hant_HK">
+      <Text>自訂（6）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6_DESC" Language="zh_Hant_HK">
+      <Text>提高定居點間距（6格間距，貿易路線距離+100%）</Text>
+    </Replace>
+
+  </LocalizedText>
+</Database>

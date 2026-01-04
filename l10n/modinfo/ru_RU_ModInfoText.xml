@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS" Language="ru_RU">
+			<Text>Настройки Расстояния Между Поселениями</Text>
+		</Replace>
+		<Replace Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS_DESC" Language="ru_RU">
+			<Text>Настройка расстояния между поселениями и дальности торговых путей</Text>
+		</Replace>
+	</LocalizedText>
+</Database>

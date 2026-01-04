@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE" Language="zh_Hans_CN">
+      <Text>定居点间距</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE_DESC" Language="zh_Hans_CN">
+      <Text>调整最小定居点间距与贸易路线距离</Text>
+    </Replace>
+
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD" Language="zh_Hans_CN">
+      <Text>标准（3）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD_DESC" Language="zh_Hans_CN">
+      <Text>标准设置（3格间距，贸易路线距离为标准）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4" Language="zh_Hans_CN">
+      <Text>自定义（4）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4_DESC" Language="zh_Hans_CN">
+      <Text>提高定居点间距（4格间距，贸易路线距离+33%）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5" Language="zh_Hans_CN">
+      <Text>自定义（5）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5_DESC" Language="zh_Hans_CN">
+      <Text>提高定居点间距（5格间距，贸易路线距离+66%）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6" Language="zh_Hans_CN">
+      <Text>自定义（6）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6_DESC" Language="zh_Hans_CN">
+      <Text>提高定居点间距（6格间距，贸易路线距离+100%）</Text>
+    </Replace>
+
+  </LocalizedText>
+</Database>

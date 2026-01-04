@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS" Language="ja_JP">
+			<Text>入植間隔設定</Text>
+		</Replace>
+		<Replace Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS_DESC" Language="ja_JP">
+			<Text>入植間隔と交易路の到達範囲を設定します </Text>
+		</Replace>
+	</LocalizedText>
+</Database>

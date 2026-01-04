@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS">
+			<Text>Settlement Spacing Settings</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS_DESC">
+			<Text>Configure settlement spacing and trade route reach</Text>
+		</Row>
+	</EnglishText>
+</Database>

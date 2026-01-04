@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS" Language="fr_FR">
+			<Text>Paramètres d’Espacement des Colonies</Text>
+		</Replace>
+		<Replace Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS_DESC" Language="fr_FR">
+			<Text>Configurer l’espacement des colonies et la portée des routes commerciales</Text>
+		</Replace>
+	</LocalizedText>
+</Database>

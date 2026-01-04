@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE" Language="pl_PL">
+      <Text>Odstępy Osiedli</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE_DESC" Language="pl_PL">
+      <Text>Dostosuj minimalne odstępy między osiedlami oraz długość szlaków handlowych w grze</Text>
+    </Replace>
+
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD" Language="pl_PL">
+      <Text>Standard (3)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD_DESC" Language="pl_PL">
+      <Text>Ustawienia standardowe (odstęp 3 pola, standardowa długość szlaków handlowych)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4" Language="pl_PL">
+      <Text>Niestandardowe (4)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4_DESC" Language="pl_PL">
+      <Text>Zwiększone odstępy między osiedlami (odstęp 4 pola, długość szlaków handlowych +33%)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5" Language="pl_PL">
+      <Text>Niestandardowe (5)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5_DESC" Language="pl_PL">
+      <Text>Zwiększone odstępy między osiedlami (odstęp 5 pól, długość szlaków handlowych +66%)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6" Language="pl_PL">
+      <Text>Niestandardowe (6)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6_DESC" Language="pl_PL">
+      <Text>Zwiększone odstępy między osiedlami (odstęp 6 pól, długość szlaków handlowych +100%)</Text>
+    </Replace>
+
+  </LocalizedText>
+</Database>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS" Language="pl_PL">
+			<Text>Ustawienia Odstępów Osiedli</Text>
+		</Replace>
+		<Replace Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS_DESC" Language="pl_PL">
+			<Text>Skonfiguruj odstępy między osiedlami oraz zasięg szlaków handlowych</Text>
+		</Replace>
+	</LocalizedText>
+</Database>

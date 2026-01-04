@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE" Language="ja_JP">
+      <Text>入植間隔</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE_DESC" Language="ja_JP">
+      <Text>最小入植間隔と交易路の距離を調整します</Text>
+    </Replace>
+
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD" Language="ja_JP">
+      <Text>標準（3）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD_DESC" Language="ja_JP">
+      <Text>標準設定（3タイル間隔、交易路距離は標準）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4" Language="ja_JP">
+      <Text>カスタム（4）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4_DESC" Language="ja_JP">
+      <Text>入植間隔を拡大（4タイル間隔、交易路距離+33%）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5" Language="ja_JP">
+      <Text>カスタム（5）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5_DESC" Language="ja_JP">
+      <Text>入植間隔を拡大（5タイル間隔、交易路距離+66%）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6" Language="ja_JP">
+      <Text>カスタム（6）</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6_DESC" Language="ja_JP">
+      <Text>入植間隔を拡大（6タイル間隔、交易路距離+100%）</Text>
+    </Replace>
+
+  </LocalizedText>
+</Database>

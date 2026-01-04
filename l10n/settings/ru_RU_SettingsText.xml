@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE" Language="ru_RU">
+      <Text>Дистанция Между Поселениями</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE_DESC" Language="ru_RU">
+      <Text>Настройте минимальную дистанцию между поселениями и дальность торговых путей в игре</Text>
+    </Replace>
+
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD" Language="ru_RU">
+      <Text>Стандарт (3)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD_DESC" Language="ru_RU">
+      <Text>Стандартные настройки (3 клетки, стандартная дальность торговых путей)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4" Language="ru_RU">
+      <Text>Пользовательский (4)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4_DESC" Language="ru_RU">
+      <Text>Увеличенная дистанция между поселениями (4 клетки, дальность торговых путей +33%)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5" Language="ru_RU">
+      <Text>Пользовательский (5)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5_DESC" Language="ru_RU">
+      <Text>Увеличенная дистанция между поселениями (5 клеток, дальность торговых путей +66%)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6" Language="ru_RU">
+      <Text>Пользовательский (6)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6_DESC" Language="ru_RU">
+      <Text>Увеличенная дистанция между поселениями (6 клеток, дальность торговых путей +100%)</Text>
+    </Replace>
+
+  </LocalizedText>
+</Database>

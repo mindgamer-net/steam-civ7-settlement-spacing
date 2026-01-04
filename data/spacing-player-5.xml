@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<GlobalParameters>
+		<Update>
+			<Where Name="CITY_MIN_RANGE"/>
+			<Set Value="5"/>
+		</Update>
+	</GlobalParameters>
+</Database>

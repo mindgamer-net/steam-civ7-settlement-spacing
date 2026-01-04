@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE" Language="fr_FR">
+      <Text>Espacement des Colonies</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE_DESC" Language="fr_FR">
+      <Text>Ajustez l’espacement minimal des colonies et la portée des routes commerciales pour la partie</Text>
+    </Replace>
+
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD" Language="fr_FR">
+      <Text>Standard (3)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD_DESC" Language="fr_FR">
+      <Text>Paramètres standard (séparation de 3 cases, portée standard des routes commerciales)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4" Language="fr_FR">
+      <Text>Personnalisé (4)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4_DESC" Language="fr_FR">
+      <Text>Espacement accru des colonies (séparation de 4 cases, portée des routes commerciales +33%)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5" Language="fr_FR">
+      <Text>Personnalisé (5)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5_DESC" Language="fr_FR">
+      <Text>Espacement accru des colonies (séparation de 5 cases, portée des routes commerciales +66%)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6" Language="fr_FR">
+      <Text>Personnalisé (6)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6_DESC" Language="fr_FR">
+      <Text>Espacement accru des colonies (séparation de 6 cases, portée des routes commerciales +100%)</Text>
+    </Replace>
+
+  </LocalizedText>
+</Database>

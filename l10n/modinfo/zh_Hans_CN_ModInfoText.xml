@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS" Language="zh_Hans_CN">
+			<Text>定居点间距设置</Text>
+		</Replace>
+		<Replace Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS_DESC" Language="zh_Hans_CN">
+			<Text>配置定居点间距和贸易路线范围 </Text>
+		</Replace>
+	</LocalizedText>
+</Database>

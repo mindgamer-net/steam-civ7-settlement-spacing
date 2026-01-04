@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE" Language="pt_BR">
+      <Text>Espaçamento de Assentamentos</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE_DESC" Language="pt_BR">
+      <Text>Ajuste o espaçamento mínimo entre assentamentos e o alcance das rotas comerciais da partida</Text>
+    </Replace>
+
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD" Language="pt_BR">
+      <Text>Padrão (3)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD_DESC" Language="pt_BR">
+      <Text>Configuração padrão (separação de 3 casas, alcance padrão das rotas comerciais)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4" Language="pt_BR">
+      <Text>Personalizado (4)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4_DESC" Language="pt_BR">
+      <Text>Espaçamento de assentamentos aumentado (separação de 4 casas, alcance das rotas comerciais +33%)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5" Language="pt_BR">
+      <Text>Personalizado (5)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5_DESC" Language="pt_BR">
+      <Text>Espaçamento de assentamentos aumentado (separação de 5 casas, alcance das rotas comerciais +66%)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6" Language="pt_BR">
+      <Text>Personalizado (6)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6_DESC" Language="pt_BR">
+      <Text>Espaçamento de assentamentos aumentado (separação de 6 casas, alcance das rotas comerciais +100%)</Text>
+    </Replace>
+
+  </LocalizedText>
+</Database>

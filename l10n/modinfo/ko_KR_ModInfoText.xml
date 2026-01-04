@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS" Language="ko_KR">
+			<Text>정착지 간격 설정</Text>
+		</Replace>
+		<Replace Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS_DESC" Language="ko_KR">
+			<Text>정착지 간격과 교역로 도달 범위를 설정합니다 </Text>
+		</Replace>
+	</LocalizedText>
+</Database>

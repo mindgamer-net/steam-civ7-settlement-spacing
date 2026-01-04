@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MG_SETTLEMENT_SPACING_TYPE">
+			<Text>Settlement Spacing</Text>
+		</Row>
+		<Row Tag="LOC_MG_SETTLEMENT_SPACING_TYPE_DESC">
+			<Text>Adjust minimal settlement spacing and trade route lengths for the game</Text>
+		</Row>
+
+		<Row Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD">
+			<Text>Standard (3)</Text>
+		</Row>
+		<Row Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD_DESC">
+			<Text>Standard settings (3 tile separation, standard trade route lengths)</Text>
+		</Row>
+		<Row Tag="LOC_MG_SETTLEMENT_SPACING_4">
+			<Text>Custom (4)</Text>
+		</Row>
+		<Row Tag="LOC_MG_SETTLEMENT_SPACING_4_DESC">
+			<Text>Increased settlement spacing (4 tile separation, trade route length increased by 33%)</Text>
+		</Row>
+		<Row Tag="LOC_MG_SETTLEMENT_SPACING_5">
+			<Text>Custom (5)</Text>
+		</Row>
+		<Row Tag="LOC_MG_SETTLEMENT_SPACING_5_DESC">
+			<Text>Increased settlement spacing (5 tile separation, trade route length increased by 66%)</Text>
+		</Row>
+		<Row Tag="LOC_MG_SETTLEMENT_SPACING_6">
+			<Text>Custom (6)</Text>
+		</Row>
+		<Row Tag="LOC_MG_SETTLEMENT_SPACING_6_DESC">
+			<Text>Increased settlement spacing (6 tile separation, trade route length increased by 100%)</Text>
+		</Row>
+
+	</EnglishText>
+</Database>

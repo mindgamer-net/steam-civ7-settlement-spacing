@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+    <Replace Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS" Language="de_DE">
+			<Text>Einstellungen für Siedlungsabstände</Text>
+		</Replace>
+    	<Replace Tag="LOC_MODULE_SETTLEMENT_SPACING_SETTINGS_DESC" Language="de_DE">
+      		<Text>Siedlungsabstände und Reichweite der Handelsrouten konfigurieren</Text>
+		</Replace>
+	</LocalizedText>
+</Database>

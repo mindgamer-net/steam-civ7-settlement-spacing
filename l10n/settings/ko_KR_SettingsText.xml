@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE" Language="ko_KR">
+      <Text>정착지 간격</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_TYPE_DESC" Language="ko_KR">
+      <Text>최소 정착지 간격과 교역로 길이를 조정합니다</Text>
+    </Replace>
+
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD" Language="ko_KR">
+      <Text>표준 (3)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_STANDARD_DESC" Language="ko_KR">
+      <Text>표준 설정 (타일 간격 3, 교역로 길이 표준)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4" Language="ko_KR">
+      <Text>사용자 지정 (4)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_4_DESC" Language="ko_KR">
+      <Text>정착지 간격 증가 (타일 간격 4, 교역로 길이 +33%)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5" Language="ko_KR">
+      <Text>사용자 지정 (5)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_5_DESC" Language="ko_KR">
+      <Text>정착지 간격 증가 (타일 간격 5, 교역로 길이 +66%)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6" Language="ko_KR">
+      <Text>사용자 지정 (6)</Text>
+    </Replace>
+    <Replace Tag="LOC_MG_SETTLEMENT_SPACING_6_DESC" Language="ko_KR">
+      <Text>정착지 간격 증가 (타일 간격 6, 교역로 길이 +100%)</Text>
+    </Replace>
+
+  </LocalizedText>
+</Database>
